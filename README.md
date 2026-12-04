@@ -24,21 +24,21 @@
 ![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dedo1911&theme=chartreuse-dark&layout=compact)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C465%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C471%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-425%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-431%20hrs%2045%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-76.53%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-75.87%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                12928 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
-🌆 Daytime                30503 commits       ██████████░░░░░░░░░░░░░░░   39.59 % 
-🌃 Evening                20221 commits       ███████░░░░░░░░░░░░░░░░░░   26.24 % 
-🌙 Night                  13397 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+🌞 Morning                12735 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
+🌆 Daytime                30465 commits       ██████████░░░░░░░░░░░░░░░   39.49 % 
+🌃 Evening                20342 commits       ███████░░░░░░░░░░░░░░░░░░   26.37 % 
+🌙 Night                  13607 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
 ```
 
 
@@ -48,20 +48,42 @@
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Markdown                 1 hr 10 mins        ████████████░░░░░░░░░░░░░   47.23 % 
+Kotlin                   25 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.90 % 
+Bash                     23 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+Text                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+Go                       8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              2 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 2 hrs 29 mins (100.0%)
+
+✍️ 4,925 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 3,667,753 Input Tokens, 446,176 Output Tokens
+
+💵 $74.21 Estimated AI Cost This Week
+
+🧠 5 AI Sessions, 23 AI Prompts
+
+Opus                     5,134 lines         █████████████████████████   99.96 % 
+Fable                    2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 3,314 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 03/12/2026 22:59:52 UTC
+ Last Updated on 04/12/2026 12:22:15 UTC
 <!--END_SECTION:waka-->
 
 <!--
