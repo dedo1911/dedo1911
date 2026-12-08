@@ -30,15 +30,15 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-83.12%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-78.64%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                14425 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
-🌆 Daytime                34243 commits       ██████████░░░░░░░░░░░░░░░   39.39 % 
-🌃 Evening                23011 commits       ███████░░░░░░░░░░░░░░░░░░   26.47 % 
-🌙 Night                  15255 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
+🌞 Morning                13630 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
+🌆 Daytime                32417 commits       ██████████░░░░░░░░░░░░░░░   39.33 % 
+🌃 Evening                21783 commits       ███████░░░░░░░░░░░░░░░░░░   26.43 % 
+🌙 Night                  14596 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
 ```
 
 
@@ -48,43 +48,43 @@
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Markdown                 6 hrs 51 mins       █████████░░░░░░░░░░░░░░░░   37.64 % 
-YAML                     2 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-Kotlin                   2 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
-Go                       1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
-Other                    1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+Markdown                 6 hrs 33 mins       █████████░░░░░░░░░░░░░░░░   37.47 % 
+YAML                     2 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Kotlin                   2 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Go                       1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+Other                    1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
 
 🔥 Editors: 
-Claude Code              18 hrs 13 mins      █████████████████████████   99.99 % 
+Claude Code              17 hrs 31 mins      █████████████████████████   99.99 % 
 VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 13 mins (100.0%)
+⏱ AI Coding Time: 17 hrs 31 mins (100.0%)
 
-✍️ 13,008 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 12,773 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 15,916,236 Input Tokens, 2,485,790 Output Tokens
+🔤 14,819,019 Input Tokens, 2,374,623 Output Tokens
 
-💵 $312.11 Estimated AI Cost This Week
+💵 $298.48 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 192 AI Prompts
+🧠 37 AI Sessions, 168 AI Prompts
 
-Opus                     12,980 lines        █████████████████████████   98.83 % 
-Fable                    154 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Opus                     12,917 lines        █████████████████████████   99.99 % 
+Fable                    1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,369 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 3,596 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 07/12/2026 05:20:18 UTC
+ Last Updated on 08/12/2026 09:19:52 UTC
 <!--END_SECTION:waka-->
 
 <!--
