@@ -30,15 +30,15 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-90.31%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-89.79%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                17450 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
-🌆 Daytime                41357 commits       ██████████░░░░░░░░░░░░░░░   38.59 % 
-🌃 Evening                28679 commits       ███████░░░░░░░░░░░░░░░░░░   26.76 % 
-🌙 Night                  19678 commits       █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+🌞 Morning                15624 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
+🌆 Daytime                36769 commits       ██████████░░░░░░░░░░░░░░░   38.48 % 
+🌃 Evening                25355 commits       ███████░░░░░░░░░░░░░░░░░░   26.53 % 
+🌙 Night                  17812 commits       █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
 ```
 
 
@@ -48,20 +48,42 @@
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    2 hrs 33 mins       █████████████████░░░░░░░░   67.31 % 
+Markdown                 46 mins             █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
+Bash                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+Go                       7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
+CSS                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.93 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              3 hrs 43 mins       █████████████████████████   98.17 % 
+VS Code                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 3 hrs 46 mins (99.14%)
+
+✍️ 305 lines written by AI, 1 lines written by hand (99.67% AI-written)
+
+🔤 2,431,231 Input Tokens, 337,135 Output Tokens
+
+💵 $36.52 Estimated AI Cost This Week
+
+🧠 9 AI Sessions, 63 AI Prompts
+
+Opus                     305 lines           █████████████████████████   100.00 % 
+Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.67% of written lines came from AI
+📄 Detailed Prompter — average 805 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.65% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 04:29:54 UTC
+ Last Updated on 31/12/2026 04:34:38 UTC
 <!--END_SECTION:waka-->
 
 <!--
